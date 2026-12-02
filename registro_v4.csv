@@ -13,7 +13,7 @@ fecha_senal,ticker,sector,evento,dist_sma50,sorpresas_4,cierre_senal,fecha_entra
 2026-11-16,DE,Industrials,2026-11-25,-0.0196,4/4,653.99,,,,,,sin hueco,
 2026-11-16,ANF,Consumer Discretionary,2026-11-24,-0.0172,4/4,145.77,,,,,,sin hueco,
 2026-11-17,WDAY,Information Technology,2026-11-24,-0.0539,4/4,182.80,,,,,,sin hueco,
-2026-11-23,MRVL,Information Technology,2026-12-01,-0.3384,4/4,144.74,2026-11-24,139.5400,,,,abierta,
+2026-11-23,MRVL,Information Technology,2026-12-01,-0.3384,4/4,144.74,2026-11-24,139.5400,2026-12-02,154.2400,0.1053,cerrada,
 2026-11-23,CRM,Information Technology,2026-12-02,-0.1873,4/4,185.46,,,,,,sin hueco,
 2026-11-23,NTAP,Information Technology,2026-12-01,-0.1481,4/4,171.64,,,,,,sin hueco,
 2026-11-23,FIVE,Consumer Discretionary,2026-12-02,-0.0598,4/4,215.96,,,,,,sin hueco,
