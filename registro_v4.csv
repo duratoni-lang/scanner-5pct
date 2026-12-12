@@ -25,5 +25,6 @@ fecha_senal,ticker,sector,evento,dist_sma50,sorpresas_4,cierre_senal,fecha_entra
 2026-11-27,SNPS,Information Technology,2026-12-08,-0.0698,4/4,420.07,2026-11-30,423.9600,2026-12-09,457.3300,0.0787,cerrada,
 2026-12-07,ORCL,Information Technology,2026-12-14,-0.2377,4/4,94.80,2026-12-08,95.2800,,,,abierta,
 2026-12-07,JBL,Information Technology,2026-12-16,-0.1251,4/4,236.45,2026-12-08,238.7300,,,,abierta,
-2026-12-10,MU,Information Technology,2026-12-17,-0.1405,4/4,709.77,,,,,,pendiente entrada,
-2026-12-10,NKE,Consumer Discretionary,2026-12-17,-0.0572,4/4,34.09,,,,,,pendiente entrada,
+2026-12-10,MU,Information Technology,2026-12-17,-0.1405,4/4,709.77,2026-12-11,727.7800,,,,abierta,
+2026-12-10,NKE,Consumer Discretionary,2026-12-17,-0.0572,4/4,34.09,2026-12-11,34.2900,,,,abierta,
+2026-12-11,PAYX,Industrials,2026-12-22,-0.0135,4/4,110.62,,,,,,pendiente entrada,
