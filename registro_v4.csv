@@ -27,4 +27,4 @@ fecha_senal,ticker,sector,evento,dist_sma50,sorpresas_4,cierre_senal,fecha_entra
 2026-12-07,JBL,Information Technology,2026-12-16,-0.1251,4/4,236.45,2026-12-08,238.7300,2026-12-17,308.0000,0.2902,cerrada,
 2026-12-10,MU,Information Technology,2026-12-17,-0.1405,4/4,709.77,2026-12-11,727.7800,2026-12-18,806.3700,0.1080,cerrada,
 2026-12-10,NKE,Consumer Discretionary,2026-12-17,-0.0572,4/4,34.09,2026-12-11,34.2900,2026-12-18,31.7500,-0.0741,cerrada,
-2026-12-11,PAYX,Industrials,2026-12-22,-0.0135,4/4,110.62,2026-12-14,110.8800,,,,abierta,
+2026-12-11,PAYX,Industrials,2026-12-22,-0.0135,4/4,110.62,2026-12-14,110.8800,2026-12-23,110.8000,-0.0007,cerrada,
